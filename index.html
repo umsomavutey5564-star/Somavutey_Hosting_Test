@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="p <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancingreconnect" href="https://fonts.googleapis.com">
+
+    <style>
+        .dancing-script {
+            font-family: "Dancing Script", cursive;
+            color: white;
+            font-size: 40px;
+
+            letter-spacing: 2px;
+            transform: rotate(-2deg);
+        }
+
+        @import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
+        .distressed-menu {
+            font-family: 'Permanent Marker', cursive;
+            font-size: 80px;
+            text-transform: uppercase;
+            transform: rotate(-2deg);
+            letter-spacing: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row">
+            <!-- Picture -->
+            <div class="lg-col-6 bg-dark text-white">
+                <center>
+                    <div>
+                        <p class="dancing-script pt-5">Special Food</p>
+                        <h1 class="distressed-menu">MENU</h1>
+                    </div>
+                    <img src="data:image/jpeg;base64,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" style="width: 380px; height:380px;" alt="image">
+                </center>
+            </div>
+            <!-- Pizza -->
+            <div class="lg-col-6">
+                <div class="row">
+                    <div class="col-12 px-4 pt-5">
+                        <h1>Pizza</h1>
+                        <hr>
+                        <div class="row ">
+                            <!--Neapolitan Pizza-->
+                            <div class="col-6">
+                                <h5>Neapolitan Pizza</h5>
+                                <p>Lorem ipsum dolor ut amet</p>
+                            </div>
+                            <div class="col-6 text-end">
+                                <h5>$55</h5>
+                            </div>
+                            <!--Sicilian Pizza-->
+                            <div class="col-6">
+                                <h5>Sicilian Pizza</h5>
+                                <p>Lorem ipsum dolor ut amet</p>
+                            </div>
+                            <div class="col-6 text-end">
+                                <h5>$89</h5>
+                            </div>
+                            <!--Greek Pizza-->
+                            <div class="col-6">
+                                <h5>Greek Pizza</h5>
+                                <p>Lorem ipsum dolor ut amet</p>
+                            </div>
+                            <div class="col-6 text-end">
+                                <h5>$81</h5>
+                            </div>
+                            <!--Detroit Pizza-->
+                            <div class="col-6">
+                                <h5>Detroit Pizza</h5>
+                                <p>Lorem ipsum dolor ut amet</p>
+                            </div>
+                            <div class="col-6 text-end">
+                                <h5>$99</h5>
+                            </div>
+                            <!--St. Louis Pizza-->
+                            <div class="col-6">
+                                <h5>St. Louis Pizza</h5>
+                                <p>Lorem ipsum dolor ut amet</p>
+                            </div>
+                            <div class="col-6 text-end">
+                                <h5>$75</h5>
+                            </div>
+                            <!--Chicken Pizza-->
+                            <div class="col-6">
+                                <h5>Chicken Pizza</h5>
+                                <p>Lorem ipsum dolor ut amet</p>
+                            </div>
+                            <div class="col-6 text-end">
+                                <h5>$58</h5>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+
+
+            <!-- Burger-->
+            <div class="col-6 bg-dark text-white">
+                <div class="row">
+                    <div class="col-12 px-4">
+                        <h1>Burger</h1>
+                        <hr>
+                        <div class="row">
+                            <!--Chicken Burger-->
+                            <div class="col-6">
+                                <h5>Chicken Burger</h5>
+                                <p>Lorem ipsum dolor ut amet</p>
+                            </div>
+                            <div class="col-6 text-end">
+                                <h5>$22</h5>
+                            </div>
+                            <!--Cheese Burger-->
+                            <div class="col-6">
+                                <h5>Cheese Burger</h5>
+                                <p>Lorem ipsum dolor ut amet</p>
+                            </div>
+                            <div class="col-6 text-end">
+                                <h5>$21</h5>
+                            </div>
+                            <!--Hot Burger-->
+                            <div class="col-6">
+                                <h5>Hot Burger</h5>
+                                <p>Lorem ipsum dolor ut amet</p>
+                            </div>
+                            <div class="col-6 text-end">
+                                <h5>$25</h5>
+                            </div>
+                            <!--Mini Burger-->
+                            <div class="col-6">
+                                <h5>Mini Burger</h5>
+                                <p>Lorem ipsum dolor ut amet</p>
+                            </div>
+                            <div class="col-6 text-end">
+                                <h5>$15</h5>
+                            </div>
+                            <!--Special Burger-->
+                            <div class="col-6">
+                                <h5>Special Burger</h5>
+                                <p>Lorem ipsum dolor ut amet</p>
+                            </div>
+                            <div class="col-6 text-end">
+                                <h5>$31</h5>
+                            </div>
+                            <!--Mutton  Burger-->
+                            <div class="col-6">
+                                <h5>Mutton Burger</h5>
+                                <p>Lorem ipsum dolor ut amet</p>
+                            </div>
+                            <div class="col-6 text-end">
+                                <h5>$23</h5>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 ">
+                <div class="col-12  px-4">
+                    <h1>Steak</h1>
+                    <hr>
+                    <div class="row">
+                        <!--Tenderloin Steak-->
+                        <div class="col-6">
+                            <h5>Tenderloin Steak </h5>
+                            <p>Lorem ipsum dolor ut amet</p>
+                        </div>
+                        <div class="col-6 text-end">
+                            <h5>$45</h5>
+                        </div>
+                        <!--Strip Steak-->
+                        <div class="col-6 ">
+                            <h5>Strip Steak</h5>
+                            <p>Lorem ipsum dolor ut amet</p>
+                        </div>
+                        <div class="col-6 text-end">
+                            <h5>$51</h5>
+                        </div>
+                        <!--Hanger Steak-->
+                        <div class="col-6">
+                            <h5>Hanger Steak</h5>
+                            <p>Lorem ipsum dolor ut amet</p>
+                        </div>
+                        <div class="col-6 text-end">
+                            <h5>$42</h5>
+                        </div>
+                        <!--Skirt Steak-->
+                        <div class="col-6">
+                            <h5>Skirt Steak </h5>
+                            <p>Lorem ipsum dolor ut amet</p>
+                        </div>
+                        <div class="col-6 text-end">
+                            <h5>$50 </h5>
+                        </div>
+                        <!--Short Ribs -->
+                        <div class="col-6">
+                            <h5>Short Ribs </h5>
+                            <p>Lorem ipsum dolor ut amet</p>
+                        </div>
+                        <div class="col-6 text-end">
+                            <h5>$44</h5>
+                        </div>
+                        <!--Flap Steak -->
+                        <div class="col-6">
+                            <h5>Flap Steak </h5>
+                            <p>Lorem ipsum dolor ut amet</p>
+                        </div>
+                        <div class="col-6 text-end">
+                            <h5>$39</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
